@@ -1,12 +1,13 @@
-import { createRouter, createWebHistory } from 'vue-router'
-
+// ...existing code...
+import { createRouter, createWebHashHistory } from 'vue-router'
+// ...existing code...
 const routes = [
   { path: '/dishAI', name: 'DishAI', component: () => import('../views/dishAI.vue') },
 ]
-
+// ...existing code...
 const router = createRouter({
-  history: createWebHistory(import.meta.env.BASE_URL),
+  history: createWebHashHistory(import.meta.env.BASE_URL),
   routes,
 })
-
+// ...existing code...
 export default router
